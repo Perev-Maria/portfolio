@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header">
+            <p>Искусство фотографии через работы известных мастеров и личные снимки автора.</p>
+            <h1>Моё хобби</h1>
+        </div>
+    </header>
+    <main>
+        <div class="prew">
+            <p>Фотографии - основная часть контента нашего времени. Смотря на некоторые, мы просто считываем нужную информацию, но в это же время другие становятся
+            произведениями искусства. И что же нужно для того, чтобы хотя бы приблизиться к этим шедеврам? В первую очередь нужно не только изучать основы 
+            компазиции, но и развивать насмотренность. Это ключевой навык любого фотографа. И я хочу поделиться, работы каких авторов я изучаю и вдохновляюсь.</p>
+        </div>
+        <div class="author">
+            <div class="sep_circle">1</div>
+            <h2>Поймать момент:<br>Анри Картье-Брессон</h2>
+            <p class="bio">Анри́ Картье́-Брессо́н — французский фотограф, мастер реалистичной фотографии XX века, фотохудожник, отец фоторепортажа и фотожурналистики, представитель документальной фотографии. Анри прожил долгую и насыщенную жизнь. Он объездил множество стран, фотографировал известных личностей: политиков, писателей, звезд шоу-бизнеса. Однако, главная роль в его снимках всегда была отведена жизни простых людей.</p>
+            <figure class="zitata">
+                <div class="krytost">
+                    «Фотография – это спонтанный импульс, исходящий от всегда внимательного глаза, который улавливает момент и его вечность.»
+                </div>
+                <figcaption class="zit-author">
+                    <img src="img/anriK.png" alt="Анри Картье-Брессон">
+                    <h3 class="name">Анри Картье-Брессон</h3>
+                </figcaption>
+            </figure>
+            <section class="gallery-slider-section">
+                <div class="container">
+                    <div class="slider-main">
+                        <button class="slider-btn prev" aria-label="Назад">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg>
+                        </button>
+
+                        <div class="slider-wrapper">
+                            <div class="slider-track">
+                                <div class="slide active" data-title="Франция, 1932" data-author="Анри Картье-Брессон">
+                                    <div class="slide-image-placeholder">
+                                        <img src="/img/gal1-1.jpg" alt="Франция, 1932 — Анри Картье-Брессон">
+                                    </div>
+                                </div>
+
+                                <div class="slide" data-title="Симона де Бовуар, Париж, Франция, 1947" data-author="Анри Картье-Брессон">
+                                    <div class="slide-image-placeholder">
+                                        <img src="/img/gal1-2.jpg" alt="Симона де Бовуар, Париж, Франция, 1947 — Анри Картье-Брессон">
+                                    </div>
+                                </div>
+
+                                <div class="slide" data-title="Португалия, 1955" data-author="Анри Картье-Брессон">
+                                    <div class="slide-image-placeholder">
+                                        <img src="/img/gal1-3.jpg" alt="Португалия, 1955 — Анри Картье-Брессон">
+                                    </div>
+                                </div>
+
+                                <div class="slide" data-title="США, 1947" data-author="Анри Картье-Брессон">
+                                    <div class="slide-image-placeholder">
+                                        <img src="/img/gal1-4.jpg" alt="США, 1947 — Анри Картье-Брессон">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="slider-btn next" aria-label="Вперед">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="slider-dots">
+                        <button class="dot active" aria-label="Слайд 1"></button>
+                        <button class="dot" aria-label="Слайд 2"></button>
+                        <button class="dot" aria-label="Слайд 3"></button>
+                        <button class="dot" aria-label="Слайд 4"></button>
+                    </div>
+
+                    <div class="slide-caption">
+                        <hr>
+                        <h4>Франция, 1932</h4>
+                        <p>Анри Картье-Брессон</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div class="my">
+            <p class="my-opinion">Фотографии Анри - моменты повседневной жизни, замеченные его внимательным взглядом и запечатленные навсегда. Он показывает жизнь такой, какая она есть и, лично меня, это учит смотреть вокруг и видеть, как интересен наш мир. Так и мне удалось "поймать" мгновения соврешенно разных людей, смотря на которые я тут же возвращаюсь туда.</p>
+            <div class="my-foto">
+                <div class="card first">
+                    <a href="#foto-china" class="foto-link first">
+                        <img src="img/china.jpg" alt="Китай, 2024" class="my-img first" height="9%">
+                    </a>
+                    <button type="button" class="like-btn" data-id="foto-china" data-base="12">
+                        <svg class="heart-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                        <span class="like-count">0</span>
+                    </button>
+                </div>
+
+                <div class="card">
+                    <a href="#foto-bali1" class="foto-link second">
+                        <img src="img/bali1.jpg" alt="Бали, 2024" class="my-img" width="560px" height="320px">
+                    </a>
+                    <button type="button" class="like-btn" data-id="foto-bali1" data-base="12">
+                        <svg class="heart-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                        <span class="like-count">0</span>
+                    </button>
+                </div>
+
+                <div class="card">
+                    <a href="#foto-bali2" class="foto-link third">
+                        <img src="img/bali2.JPG" alt="Бали, 2024" class="my-img" width="560px" height="320px">
+                    </a>
+                    <button type="button" class="like-btn" data-id="foto-bali2" data-base="12">
+                        <svg class="heart-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                        <span class="like-count">0</span>
+                    </button>
+                </div>
+                </div>
+
+                <a href="#_" class="lightbox" id="foto-china">
+                    <span class="lightbox-close" aria-label="Закрыть">x</span>
+                    <img src="img/china.jpg" alt="Китай, 2024" width="600px" height="870px">
+                    <span class="lightbox-caption">Китай, 2024</span>
+                </a>
+
+                <a href="#_" class="lightbox" id="foto-bali1">
+                    <span class="lightbox-close" aria-label="Закрыть">x</span>
+                    <img src="img/bali1.jpg" alt="Бали, 2024" width="1280px" height="860px">
+                    <span class="lightbox-caption">Бали, 2024</span>
+                </a>
+
+                <a href="#_" class="lightbox" id="foto-bali2">
+                    <span class="lightbox-close" aria-label="Закрыть">x</span>
+                    <img src="img/bali2.jpg" alt="Бали, 2024" width="1300px" height="860px">
+                    <span class="lightbox-caption">Бали, 2024</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="author">
+            <div class="sep_circle">2</div>
+            <h2>Прекрасная природа:<br>Ансель Адамс</h2>
+            <p class="bio">Ансель Истон Адамс — американский фотограф, наиболее известный своими чёрно-белыми снимками американского Запада.  Адамс снимал на крупноформатные камеры. Его работы отличает высочайшая четкость и глубокий черный цвет. Всю жизнь боролся за сохранение дикой природы, удостоен Президентской медали свободы. В 1932 году основал группу f/64, выступая за реалистичную «прямую» фотографию.</p>
+            <figure class="zitata">
+                <div class="krytost">
+                    «Фотография – это суровая и яркая поэзия реальности.»
+                </div>
+                <figcaption class="zit-author">
+                    <img src="img/anselA.png" alt="Ансель Адамс">
+                    <h3 class="name">Ансель Адамс</h3>
+                </figcaption>
+            </figure>
+            <section class="gallery-slider-section">
+                <div class="container">
+                    <div class="slider-main">
+                        <button class="slider-btn prev" aria-label="Назад">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg>
+                        </button>
+
+                        <div class="slider-wrapper">
+                            <div class="slider-track">
+                                <div class="slide active" data-title="" data-author="Ансель Адамс">
+                                    <div class="slide-image-placeholder">
+                                        <img src="/img/gal2-1.jpg" alt="Ансель Адамс">
+                                    </div>
+                                </div>
+
+                                <div class="slide" data-title="Недалеко от Монтерея" data-author="Ансель Адамс">
+                                    <div class="slide-image-placeholder">
+                                        <img src="/img/gal2-2.jpg" alt="Недалеко от Монтерея — Ансель Адамс">
+                                    </div>
+                                </div>
+
+                                <div class="slide" data-title="10" data-author="Ансель Адамс">
+                                    <div class="slide-image-placeholder">
+                                        <img src="/img/gal2-3.jpg" alt="10 — Ансель Адамс">
+                                    </div>
+                                </div>
+
+                                <div class="slide" data-title="28" data-author="Ансель Адамс">
+                                    <div class="slide-image-placeholder">
+                                        <img src="/img/gal2-4.jpg" alt="28 — Ансель Адамс">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="slider-btn next" aria-label="Вперед">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="slider-dots">
+                        <button class="dot active" aria-label="Слайд 1"></button>
+                        <button class="dot" aria-label="Слайд 2"></button>
+                        <button class="dot" aria-label="Слайд 3"></button>
+                        <button class="dot" aria-label="Слайд 4"></button>
+                    </div>
+
+                    <div class="slide-caption">
+                        <hr>
+                        <h4></h4>
+                        <p>Ансель Адамс</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div class="my">
+            <p class="my-opinion">Природа очень часто служит вдохновением для творческих людей, а Адамс сделал это своей профессией. Красивые пейзажи, имеющие интересные линии, симметрию, множество деталей, хочется долго рассматривать. Путешествуя, особенно хочется фотографировать все вокруг, так и я заимствую его приемы, чтобы сделать интересный кадр на память.</p>
+            <div class="my-foto">
+                <div class="card first">
+                    <a href="#foto-bali3" class="foto-link first" height="93%">
+                        <img src="img/bali3.jpg" alt="Бали, 2025" class="my-img first">
+                    </a>
+                    <button type="button" class="like-btn" data-id="bali31" data-base="12">
+                        <svg class="heart-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                        <span class="like-count">0</span>
+                    </button>
+                </div>
+
+                <div class="card">
+                    <a href="#foto-byr1" class="foto-link">
+                        <img src="img/byr1.jpg" alt="Бурятия, 2025" class="my-img" width="560px" height="300px">
+                    </a>
+                    <button type="button" class="like-btn" data-id="byr1" data-base="12">
+                        <svg class="heart-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                        <span class="like-count">0</span>
+                    </button>
+                </div>
+
+                <div class="card">
+                    <a href="#foto-byr2" class="foto-link">
+                        <img src="img/byr2.jpg" alt="Бурятия, 2025" class="my-img" width="560px" height="300px">
+                    </a>
+                    <button type="button" class="like-btn" data-id="byr2" data-base="12">
+                        <svg class="heart-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                        <span class="like-count">0</span>
+                    </button>
+                </div>
+
+                <a href="#_" class="lightbox" id="foto-thai1">
+                    <span class="lightbox-close" aria-label="Закрыть">x</span>
+                    <img src="img/thai1.jpg" alt="Тайланд, 2025">
+                    <span class="lightbox-caption">Тайланд, 2025</span>
+                </a>
+
+                <a href="#_" class="lightbox" id="foto-byr1">
+                    <span class="lightbox-close" aria-label="Закрыть">x</span>
+                    <img src="img/byr1.jpg" alt="Бурятия, 2025">
+                    <span class="lightbox-caption">Бурятия, 2025</span>
+                </a>
+
+                <a href="#_" class="lightbox" id="foto-byr2">
+                    <span class="lightbox-close" aria-label="Закрыть">x</span>
+                    <img src="img/byr2.jpg" alt="Бурятия, 2025">
+                    <span class="lightbox-caption">Бурятия, 2025</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="author">
+            <div class="sep_circle">3</div>
+            <h2>Красота вокруг:<br>Пол Капонигро</h2>
+            <p class="bio">Пол Капони́гро — американский фотограф, мастер пейзажной фотографии и фотонатюрморта. Он начал исследовать мир с помощью фотоаппарата в 13 лет и с тех редко выпускал камеру из рук на сколько-нибудь значительный промежуток времени. Его карьера фотографа длится уже более полувека. Капонигро неоднократно принимал участие в выставках, получил ряд престижных премий и грантов. Его фотографии входят в постоянные экспозиции музеев по всему миру.</p>
+            <figure class="zitata">
+                <div class="krytost">
+                    «Одно дело составить представление о том, как выглядит человек, другое – сделать портрет того, кем он является.»
+                </div>
+                <figcaption class="zit-author">
+                    <img src="img/polK.jpg" alt="Пол Капонигро">
+                    <h3 class="name">Пол Капонигро</h3>
+                </figcaption>
+            </figure>
+            <section class="gallery-slider-section">
+                <div class="container">
+                    <div class="slider-main">
+                        <button class="slider-btn prev" aria-label="Назад">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg>
+                        </button>
+
+                        <div class="slider-wrapper">
+                            <div class="slider-track">
+                                <div class="slide active" data-title="" data-author="Пол Капонигро">
+                                    <div class="slide-image-placeholder">
+                                        <img src="/img/gal3-1.jpg" alt="Пол Капонигро">
+                                    </div>
+                                </div>
+
+                                <div class="slide" data-title="" data-author="Пол Капонигро">
+                                    <div class="slide-image-placeholder">
+                                        <img src="/img/gal3-2.jpg" alt="Пол Капонигро">
+                                    </div>
+                                </div>
+
+                                <div class="slide" data-title="" data-author="Пол Капонигро">
+                                    <div class="slide-image-placeholder">
+                                        <img src="/img/gal3-3.jpg" alt="Пол Капонигро">
+                                    </div>
+                                </div>
+
+                                <div class="slide" data-title="" data-author="Пол Капонигро">
+                                    <div class="slide-image-placeholder">
+                                        <img src="/img/gal3-4.jpg" alt="Пол Капонигро">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="slider-btn next" aria-label="Вперед">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="slider-dots">
+                        <button class="dot active" aria-label="Слайд 1"></button>
+                        <button class="dot" aria-label="Слайд 2"></button>
+                        <button class="dot" aria-label="Слайд 3"></button>
+                        <button class="dot" aria-label="Слайд 4"></button>
+                    </div>
+
+                    <div class="slide-caption">
+                        <hr>
+                        <h4></h4>
+                        <p>Пол Капонигро</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div class="my">
+            <p class="my-opinion">Пол создает удивительные фотографии, передающие всю атмосферу и настроение, что сможет далеко не каждый. Он использует интересные приёмы - длинная выдержка, то четкие линии, то размытый пейзаж. Кроме того, автор создает красивые натюрморты, которыми я вдохновляюсь в том числе. Цитата Капонигро, приведенная выше, заставила меня задуматься о портретной съемке и попробовать себя и в ней.</p>
+            <div class="my-foto last">
+                <div class="card first">
+                    <a href="#foto-thai1" class="foto-link first">
+                        <img src="img/thai1.jpg" alt="Тайланд, 2025" class="my-img">
+                    </a>
+                    <button type="button" class="like-btn" data-id="thai1" data-base="12">
+                        <svg class="heart-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                        <span class="like-count">0</span>
+                    </button>
+                </div>
+
+                <div class="card">
+                    <a href="#foto-panki" class="foto-link">
+                        <img src="img/panki.jpg" alt="Санкт-Петербург, 2024" class="my-img">
+                    </a>
+                    <button type="button" class="like-btn" data-id="spb1" data-base="12">
+                        <svg class="heart-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                        <span class="like-count">0</span>
+                    </button>
+                </div>
+
+                <div class="card">
+                    <a href="#foto-nat1" class="foto-link" height="90%">
+                        <img src="img/nat1.jpg" alt="Санкт-Петербург, 2025" class="my-img">
+                    </a>
+                    <button type="button" class="like-btn" data-id="spb2" data-base="12">
+                        <svg class="heart-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                        <span class="like-count">0</span>
+                    </button>
+                    </div>
+                </div>
+
+                <a href="#_" class="lightbox" id="foto-bali3">
+                    <span class="lightbox-close" aria-label="Закрыть">x</span>
+                    <img src="img/bali3.jpg" alt="Бали, 2025" width="655px" height="870px">
+                    <span class="lightbox-caption">Бали, 2025</span>
+                </a>
+
+                <a href="#_" class="lightbox" id="foto-panki">
+                    <span class="lightbox-close" aria-label="Закрыть">x</span>
+                    <img src="img/panki.jpg" alt="Санкт-Петербург, 2024" width="600px" height="870px">
+                    <span class="lightbox-caption">Санкт-Петербург, 2024</span>
+                </a>
+
+                <a href="#_" class="lightbox" id="foto-nat1">
+                    <span class="lightbox-close" aria-label="Закрыть">x</span>
+                    <img src="img/nat1.jpg" alt="Санкт-Петербург, 2025" width="615px" height="870px">
+                    <span class="lightbox-caption">Санкт-Петербург, 2025</span>
+                </a>
+            <p class="my-opinion">Подводя итог, хочется сказать, что фотография - удивительное искусство, показывающее момент, настоящую реальность и людей вокруг. Каждый из нас делает снимки и любой из них уникален, ведь все видят мир по-разному. И вдохновляясь авторами выше, я лишь нахожу интересные приёмы, ракурсы и техники, развивая ту саму насмотренность. Это доступное средство самовыражения, овладеть которым может любой, а кто-то и вовсе сделать своим призванием.</p>
+            </div>
+        </div>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
